@@ -1,29 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" font-family="Microsoft YaHei, PingFang SC, SimHei, sans-serif">
-<rect width="1000" height="640" fill="#ffffff"/>
-<text 五个核心：同一笔账单的五个项目</text>
-<text 看见 · 记住 · 跟上 → 选择（至多取二）→ 讲述 → 元学习</text>
-<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3 L0,6 z" fill="#666666"/></marker><marker id="ahg" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3 L0,6 z" fill="#b8862f"/></marker></defs>
-<rect x="90" y="100" width="240" height="110" rx="8" fill="#f5f7fa" stroke="#2f6db0" stroke-width="1.4"/>
-<text 看见（对象）</text>
-<text 区分 / 二次型</text>
-<line x1="210" y1="212" x2="210" y2="268" stroke="#2f6db0" stroke-width="2.0" marker-end="url(#ah)"/>
-<rect x="380" y="100" width="240" height="110" rx="8" fill="#f5f7fa" stroke="#2e7d32" stroke-width="1.4"/>
-<text 记住（预算）</text>
-<text 容量 / 压缩</text>
-<line x1="500" y1="212" x2="500" y2="268" stroke="#2e7d32" stroke-width="2.0" marker-end="url(#ah)"/>
-<rect x="670" y="100" width="240" height="110" rx="8" fill="#f5f7fa" stroke="#ef6c00" stroke-width="1.4"/>
-<text 跟上（时钟）</text>
-<text 多尺度 / τ</text>
-<line x1="790" y1="212" x2="790" y2="268" stroke="#ef6c00" stroke-width="2.0" marker-end="url(#ah)"/>
-<rect x="250" y="270" width="500" height="120" rx="8" fill="#fff8e1" stroke="#b8862f" stroke-width="1.4"/>
-<text 选择：C-A-T 不可能三角</text>
-<text 看得准（C）· 拼得上（A）· 传得下去（T）</text>
-<text 有限复杂度下，至多同时满足两个</text>
-<line x1="500" y1="392" x2="500" y2="446" stroke="#b8862f" stroke-width="2.0" marker-end="url(#ah)"/>
-<rect x="250" y="450" width="500" height="80" rx="8" fill="#f3e9f7" stroke="#8e5a9c" stroke-width="1.4"/>
-<text 讲述：诠释 ＝ 给竞争命题分配置信度</text>
-<text 把坐标系反过来，用在“我们如何讲述”上</text>
-<line x1="500" y1="532" x2="500" y2="580" stroke="#666666" stroke-width="2.0" marker-end="url(#ah)"/>
-<rect x="150" y="584" width="700" height="46" rx="8" fill="#eef2f6" stroke="#2f6db0" stroke-width="1.4"/>
-<text 元学习：观察 → 抽象 → 建模 → 应用 → 反馈 → 更新</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="Microsoft YaHei, PingFang SC, SimHei, sans-serif">
+<rect width="1000" height="700" fill="#fdfcf8"/>
+<text x="500.0" y="46" text-anchor="middle" font-size="22" fill="#1a1a1a" font-weight="700">本系列九本书：六个核心、三个入口与一条母题</text>
+<text x="500.0" y="74" text-anchor="middle" font-size="13" fill="#666666" font-weight="normal">内圈六本各承担一个核心；外圈三本是入口；箭头＝引用或借用其核心</text>
+<rect x="300" y="296" width="400" height="92" rx="12" fill="#fffdf8" stroke="#b8862f" stroke-width="1.4"/>
+<text x="500.0" y="326" text-anchor="middle" font-size="14.5" fill="#1a1a1a" font-weight="700">母题：复杂系统如何保持结构、</text>
+<text x="500.0" y="348" text-anchor="middle" font-size="14.5" fill="#1a1a1a" font-weight="700">如何变化、如何生成新结构</text>
+<text x="500.0" y="372" text-anchor="middle" font-size="12" fill="#666666" font-weight="normal">六本书＝六次切法</text>
+<rect x="120" y="190" width="190" height="78" rx="10" fill="#ffffff" stroke="#3a6ea5" stroke-width="1.4"/>
+<text x="215" y="220" text-anchor="middle" font-size="17" fill="#3a6ea5" font-weight="700">看见</text>
+<text x="215" y="244" text-anchor="middle" font-size="13" fill="#1a1a1a" font-weight="normal">区分的语言</text>
+<rect x="120" y="300" width="190" height="78" rx="10" fill="#ffffff" stroke="#009E73" stroke-width="1.4"/>
+<text x="215" y="330" text-anchor="middle" font-size="17" fill="#009E73" font-weight="700">记住</text>
+<text x="215" y="354" text-anchor="middle" font-size="13" fill="#1a1a1a" font-weight="normal">遗忘的边界</text>
+<rect x="120" y="410" width="190" height="78" rx="10" fill="#ffffff" stroke="#c94f4f" stroke-width="1.4"/>
+<text x="215" y="440" text-anchor="middle" font-size="17" fill="#c94f4f" font-weight="700">跟上</text>
+<text x="215" y="464" text-anchor="middle" font-size="13" fill="#1a1a1a" font-weight="normal">错位的时间</text>
+<rect x="720" y="178" width="190" height="78" rx="10" fill="#ffffff" stroke="#b8862f" stroke-width="1.4"/>
+<text x="815" y="208" text-anchor="middle" font-size="17" fill="#b8862f" font-weight="700">选择</text>
+<text x="815" y="232" text-anchor="middle" font-size="13" fill="#1a1a1a" font-weight="normal">选择的代价</text>
+<rect x="720" y="296" width="190" height="78" rx="10" fill="#ffffff" stroke="#3a6ea5" stroke-width="1.4"/>
+<text x="815" y="326" text-anchor="middle" font-size="17" fill="#3a6ea5" font-weight="700">讲述</text>
+<text x="815" y="350" text-anchor="middle" font-size="13" fill="#1a1a1a" font-weight="normal">诠释的权衡</text>
+<rect x="720" y="414" width="190" height="78" rx="10" fill="#ffffff" stroke="#c94f4f" stroke-width="1.4"/>
+<text x="815" y="444" text-anchor="middle" font-size="17" fill="#c94f4f" font-weight="700">临界</text>
+<text x="815" y="468" text-anchor="middle" font-size="13" fill="#1a1a1a" font-weight="normal">涌现的临界</text>
+<rect x="60" y="540" width="200" height="78" rx="12" fill="#f7f9fb" stroke="#666666" stroke-width="1.4"/>
+<text x="160" y="568" text-anchor="middle" font-size="11.5" fill="#666666" font-weight="normal">入口一 · 通俗读本</text>
+<text x="160" y="594" text-anchor="middle" font-size="15" fill="#1a1a1a" font-weight="700">只能选两样</text>
+<rect x="400" y="540" width="200" height="78" rx="12" fill="#f7f9fb" stroke="#666666" stroke-width="1.4"/>
+<text x="500" y="568" text-anchor="middle" font-size="11.5" fill="#666666" font-weight="normal">入口二 · 通俗读本</text>
+<text x="500" y="594" text-anchor="middle" font-size="15" fill="#1a1a1a" font-weight="700">热点的账单</text>
+<rect x="740" y="540" width="200" height="78" rx="12" fill="#f7f9fb" stroke="#666666" stroke-width="1.4"/>
+<text x="840" y="568" text-anchor="middle" font-size="11.5" fill="#666666" font-weight="normal">入口三 · 科普专著</text>
+<text x="840" y="594" text-anchor="middle" font-size="15" fill="#1a1a1a" font-weight="700">术语的账单</text>
+<line x1="160" y1="540" x2="185" y2="496" stroke="#b8862f" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#ah)"/>
+<line x1="500" y1="540" x2="500" y2="392" stroke="#b8862f" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#ah)"/>
+<line x1="840" y1="540" x2="815" y2="496" stroke="#b8862f" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#ah)"/>
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3.2" orient="auto"><path d="M0,0 L7,3.2 L0,6.4 z" fill="#b8862f"/></marker></defs>
+<text x="500.0" y="668" text-anchor="middle" font-size="12.5" fill="#666666" font-weight="normal">读法：从外圈任选一本进入，再顺着箭头找它借的那本专著。九本书共用一条母题，不共用一套结论。</text>
 </svg>
