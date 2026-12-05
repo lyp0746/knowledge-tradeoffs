@@ -16,12 +16,8 @@ BACK = [
     ('后记\u3000写给十年后的读者', 'back_postscript.html', 'apxp'),
     ('本系列（九本书）', 'back_series.html', 'apxs'),
     ('术语表\u3000大词变小词', 'back_glossary.html', 'apxg'),
-    ('附录 A\u3000六个核心一页速查', 'appendix_a.html', 'apxA'),
-    ('附录 B\u3000图：关系图、图解与随身图', 'appendix_b.html', 'apxB'),
-    ('附录 C\u3000最小可验证单元与如何反驳它', 'appendix_c.html', 'apxC'),
-    ('附录 D\u3000工具与入口', 'appendix_d.html', 'apxD'),
-    ('附录 E\u3000延伸阅读：从哪一本开始', 'appendix_e.html', 'apxE'),
-    ('附录 F\u3000证据与数据缺口', 'appendix_f.html', 'apxF'),
+    ('附录 E\u3000工具与清单', 'appendix_e.html', 'apxE'),
+    ('附录 F\u3000否证线总表', 'appendix_f.html', 'apxF'),
 ]
 
 # 特性开关：默认全关；打开即改变版式，改前先量页数
