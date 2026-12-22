@@ -14,7 +14,7 @@ FRONT = [
 BACK = [
     ('尾声\u3000元学习：一本永远写不完的书', 'back_epilogue.html', 'apxe'),
     ('后记\u3000写给十年后的读者', 'back_postscript.html', 'apxp'),
-    ('本系列（九本书）', 'back_series.html', 'apxs'),
+    ('本系列', 'back_series.html', 'apxs'),
     ('术语表\u3000大词变小词', 'back_glossary.html', 'apxg'),
     ('附录 E\u3000工具与清单', 'appendix_e.html', 'apxE'),
     ('附录 F\u3000否证线总表', 'appendix_f.html', 'apxF'),
